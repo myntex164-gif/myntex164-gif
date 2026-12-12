@@ -10,6 +10,7 @@ Chào mừng đến với trang GitHub chính thức của **[MynPix](https://my
 - **Báo Cáo Thống Kê 587 Font Việt Hóa 2026 (Dữ liệu mở CC BY 4.0):** [https://mynpix.io.vn/thong-ke-font-viet-hoa](https://mynpix.io.vn/thong-ke-font-viet-hoa)
 - **6 Bộ Design Kit Theo Chủ Đề (Tết, YEP, F&B, Spa, Bao bì, BĐS):** [https://mynpix.io.vn/bo-suu-tap](https://mynpix.io.vn/bo-suu-tap)
 - **Tin Tức & Hướng Dẫn Thiết Kế Đồ Họa:** [https://mynpix.io.vn/tin-tuc](https://mynpix.io.vn/tin-tuc)
+- **Bộ Nhận Diện & Logo MynPix Chính Thức (SVG/PNG/PDF):** [https://mynpix.io.vn/tin-tuc/gioi-thieu-bo-logo-mynpix](https://mynpix.io.vn/tin-tuc/gioi-thieu-bo-logo-mynpix)
 - **RSS 2.0 Feed:** [https://mynpix.io.vn/rss.xml](https://mynpix.io.vn/rss.xml)
 
 ## Dự án Mã Nguồn Mở nổi bật
